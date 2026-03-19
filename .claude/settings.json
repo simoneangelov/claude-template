@@ -1,0 +1,26 @@
+{
+	"hooks": {
+	  "Stop": [
+		 {
+			"hooks": [
+			  {
+				 "type": "command",
+				 "command": "/Users/simoneangelov/Documents/chargeback-copilot/.claude/notify.sh"
+			  }
+			]
+		 }
+	  ],
+	  "Notification": [
+		 {
+			"matcher": "idle_prompt",
+			"hooks": [
+			  {
+				 "type": "command",
+				 "command": "/Users/simoneangelov/Documents/chargeback-copilot/.claude/notify.sh"
+			  }
+			]
+		 }
+	  ]
+	}
+ }
+ 
